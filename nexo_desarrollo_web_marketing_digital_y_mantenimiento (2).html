@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Nexo Digital Lab | High-Impact Tech Agency</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-primary": "#732ee4", "surface-tint": "#d2bbff", "tertiary-container": "#007650", "tertiary-fixed-dim": "#4edea3", "on-primary": "#3f008e", "on-primary-fixed": "#25005a", "on-tertiary": "#003824", "on-secondary-fixed-variant": "#004e5c", "secondary-container": "#03b5d3", "secondary": "#4cd7f6", "primary": "#d2bbff", "on-primary-container": "#ede0ff", "surface-bright": "#353944", "on-secondary": "#003640", "on-tertiary-container": "#76ffc2", "on-secondary-fixed": "#001f26", "on-error-container": "#ffdad6", "background": "#0f131d", "primary-container": "#7c3aed", "on-secondary-container": "#00424e", "secondary-fixed-dim": "#4cd7f6", "on-error": "#690005", "on-surface": "#dfe2f1", "tertiary": "#4edea3", "surface": "#0f131d", "on-surface-variant": "#ccc3d8", "surface-dim": "#0f131d", "on-background": "#dfe2f1", "error-container": "#93000a", "on-tertiary-fixed": "#002113", "primary-fixed": "#eaddff", "surface-variant": "#313540", "inverse-on-surface": "#2c303b", "inverse-surface": "#dfe2f1", "outline": "#958da1", "on-primary-fixed-variant": "#5a00c6", "surface-container-low": "#171b26", "tertiary-fixed": "#6ffbbe", "error": "#ffb4ab", "surface-container-lowest": "#0a0e18", "on-tertiary-fixed-variant": "#005236", "surface-container-high": "#262a35", "primary-fixed-dim": "#d2bbff", "surface-container-highest": "#313540", "outline-variant": "#4a4455", "secondary-fixed": "#acedff", "surface-container": "#1c1f2a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin-sm": "1rem", "margin-lg": "3rem", "margin": "1.5rem", "gutter-sm": "1rem", "gutter-lg": "2rem", "space-lg": "1.5rem", "space-xl": "2rem", "space-3xl": "4.5rem", "space-2xl": "3rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "gutter": "1.5rem" }, "fontFamily": { "label-md": ["Space Grotesk"], "body-sm": ["Inter"], "headline-sm": ["Space Grotesk"], "display-hero-mobile": ["Space Grotesk"], "body-xl": ["Inter"], "code-sm": ["Inter"], "headline-lg": ["Space Grotesk"], "label-lg": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "display-hero": ["Space Grotesk"], "headline-lg-mobile": ["Space Grotesk"], "body-md": ["Inter"] }, "fontSize": { "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-sm": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "display-hero-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-xl": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "code-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }], "headline-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-md": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "display-hero": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }] } } } };</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.4)]"><div class="h-20 max-w-[1280px] mx-auto px-gutter-sm md:px-gutter lg:px-gutter-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><img alt="Nexo Digital Lab Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDNNi74eZ6f_g9jAXRft7t4kAPMzvKY0ii5SpUqXf9C8PTnglMcl7GvVZc4maqQqkiY1gwAMb2_zHGqttoF70GfqPvcrIPPDeLVW-r2bY22bLYZzrqmNcH-guZkjZe4E8WnU52EzktRVEab2LlcGnY8bNk6cGxqGJYnzWN6nz0jey8wRj8Uisow1CA1m1RUhkJ5BRQ7gW8ovf7YHbCwc-ag8m13nmjngFgxM2LIb3lq"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold hidden sm:inline-block">Nexo<span class="text-secondary">.</span></span></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="bg-primary-container text-on-primary-container rounded-lg px-space-sm py-space-xs font-semibold"><a aria-current="page" class="transition-colors bg-primary-container text-on-primary-container rounded-lg px-space-sm py-space-xs font-semibold" data-path="servicios" href="#">Servicios</a><a class="text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="beneficios" href="#">Beneficios</a><a class="text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="proceso" href="#">Proceso</a><a class="text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="preguntas-frecuentes" href="#">Preguntas Frecuentes</a><a class="text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="casos-de-exito" href="#">Casos de Éxito</a></nav><div class="flex items-center gap-space-md"><a class="relative inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-primary-container hover:bg-secondary-container text-on-primary-container hover:text-on-secondary-container font-label-lg text-label-lg transition-all shadow-[0_0_24px_rgba(124,58,237,0.45),0_0_4px_rgba(6,182,212,0.6)] group" href="https://wa.me/584127721317" rel="noopener noreferrer" target="_blank"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary-fixed"></span></span><span class="material-symbols-outlined text-[18px]">chat</span><span>Hablar por WhatsApp</span></a><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7gbX3D0beA6obtEOuFMGdL30JQD_enS6_I1SFgFq7cxLPImav6_rR08olseM96VXW2dI6FlhU1FAvpsiMn9zJt1IjGrTZncft7riymh34MPv77MvxNneeWTD-uecFc-EJcQ4-9zOXuPsQPT7OU9SwxzPUBiMOU1BNWHL4DCKBMroOb4N2ScLCfxjTTTbiyhMwst3Df95fvIdkhkhNPODR0ZWakbJUQWpUH0dd-Mw"/></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full relative overflow-hidden">
+<!-- Ambient Glow Orbs -->
+<div class="absolute -top-32 -left-20 w-[580px] h-[580px] bg-primary-container/20 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+<div class="absolute top-[35%] -right-32 w-[640px] h-[640px] bg-secondary-container/15 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+<div class="absolute top-[70%] left-1/3 w-[500px] h-[500px] bg-tertiary-container/15 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+<!-- HERO SECTION -->
+<section class="relative w-full max-w-[1280px] mx-auto px-gutter-sm md:px-gutter lg:px-gutter-lg pt-space-xl md:pt-space-3xl pb-space-2xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+<!-- Text & Conversion Column -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- Scarcity / High Speed Badge -->
+<div class="inline-flex items-center gap-space-xs bg-surface-container-high px-space-md py-space-xs rounded-full w-fit shadow-md">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</span>
+<span class="font-label-md text-label-md text-secondary tracking-wide uppercase">⚡ Sitios Web Listos en 6 Días Hábiles</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">| +300% Tasa de Conversión</span>
+</div>
+<!-- Persuasive Title -->
+<h1 class="font-headline-lg text-headline-lg text-on-surface leading-tight font-bold tracking-tight">
+          Tu negocio no necesita solo una web bonita; necesita una 
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-tertiary">
+            máquina de ventas automatizada 24/7.
+          </span>
+</h1>
+<!-- Pain Point Subtitle -->
+<p class="font-body-xl text-body-xl text-on-surface-variant leading-relaxed max-w-2xl">
+          Sitios lentos y abandonados te hacen perder clientes todos los días. Desarrollamos arquitectura web ultrarrápida con <strong class="text-tertiary font-semibold">Score 99/100 en Google</strong> y mantenimiento técnico blindado para que solo te preocupes por cobrar y escalar.
+        </p>
+<!-- CTAs & Micro-Proof -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md pt-space-xs">
+<a class="relative inline-flex items-center justify-center gap-space-sm px-space-xl py-space-md rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg transition-all duration-300 shadow-[0_0_28px_rgba(124,58,237,0.5),0_0_8px_rgba(6,182,212,0.6)] hover:shadow-[0_0_36px_rgba(124,58,237,0.7),0_0_12px_rgba(78,222,163,0.7)] group" href="https://wa.me/584127721317?text=Hola%20Nexo,%20quiero%20cotizar%20mi%20sitio%20web" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-tertiary transition-transform group-hover:scale-110">electric_bolt</span>
+<span>Iniciar mi proyecto por WhatsApp</span>
+<span class="bg-surface-container-lowest/60 text-secondary px-space-xs py-0.5 rounded font-code-sm text-code-sm">0412-7721317</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-md rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-lg text-label-lg transition-colors" href="#simulador">
+<span class="material-symbols-outlined text-[20px] text-secondary">smart_toy</span>
+<span>Probar Simulador de Preguntas</span>
+</a>
+</div>
+<!-- Trust Badges Under CTA -->
+<div class="flex flex-wrap items-center gap-space-lg pt-space-xs text-on-surface-variant font-code-sm text-code-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px]">verified</span>
+<span>Respaldo y SLA 99.9%</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">calendar_month</span>
+<span>Cronograma exacto: 6 días</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">lock</span>
+<span>Inversión 50% / 50%</span>
+</div>
+</div>
+</div>
+<!-- High Tech Holographic Showcase Card -->
+<div class="lg:col-span-5 relative mt-space-xl lg:mt-0">
+<div class="relative rounded-xl overflow-hidden bg-surface-container-low/80 backdrop-blur-xl p-space-md shadow-2xl">
+<!-- Terminal Header -->
+<div class="flex items-center justify-between pb-space-sm mb-space-sm bg-surface-container px-space-md py-space-xs rounded-lg">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary"></span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant font-medium">nexo-core://telemetry.live</span>
+<span class="inline-flex items-center gap-1 font-label-md text-label-md text-tertiary">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+              ONLINE
+            </span>
+</div>
+<!-- Glass Graphic Metric Simulation -->
+<div class="relative rounded-lg overflow-hidden bg-surface-container-lowest p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-code-sm text-code-sm text-secondary uppercase tracking-widest">Nexo Speed Audit</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Google Core Web Vitals</h2>
+</div>
+<div class="text-right">
+<span class="font-headline-lg text-headline-lg text-tertiary font-bold tracking-tight">99<span class="text-headline-sm text-on-surface-variant">/100</span></span>
+</div>
+</div>
+<!-- SVG Gauge & Chart Visualization -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant">
+<span>Latencia de Servidor Cloud</span>
+<span class="text-secondary font-bold">12ms (Instantáneo)</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-secondary to-tertiary h-full rounded-full w-[96%]"></div>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant pt-space-xs">
+<span>Tasa de Retención de Usuarios</span>
+<span class="text-tertiary font-bold">+84.6% vs. Promedio</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-primary-container to-secondary h-full rounded-full w-[88%]"></div>
+</div>
+</div>
+<!-- Interactive Metric Pills -->
+<div class="grid grid-cols-3 gap-space-xs pt-space-xs">
+<div class="bg-surface-container p-space-sm rounded-lg text-center">
+<span class="font-code-sm text-code-sm text-on-surface-variant block">Plazo Récord</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">6 Días</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg text-center">
+<span class="font-code-sm text-code-sm text-on-surface-variant block">Conversión</span>
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">3.4x</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg text-center">
+<span class="font-code-sm text-code-sm text-on-surface-variant block">Uptime SLA</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">99.9%</span>
+</div>
+</div>
+<!-- Mini Live Console Output -->
+<div class="p-space-sm bg-surface-container-high rounded font-code-sm text-code-sm text-on-surface-variant flex flex-col gap-1">
+<div class="text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">terminal</span>
+<span>$ nexo-stack --deploy --production</span>
+</div>
+<span class="text-on-surface font-medium">&gt; 50% Anticipo validado: Servidor &amp; Dominio asignados.</span>
+<span class="text-tertiary">&gt; Pipeline de conversión optimizado con éxito en 6 días.</span>
+</div>
+</div>
+<!-- Bottom Micro Notification -->
+<div class="mt-space-sm p-space-xs px-space-sm bg-surface-container-highest/60 rounded flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Soporte Técnico Directo:</span>
+<span class="font-code-sm text-code-sm text-secondary font-bold">0412-7721317 (WhatsApp)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PSYCHOLOGICAL TRIGGERS & CLEAR RULES -->
+<section class="w-full bg-surface-container-lowest/70 py-space-3xl">
+<div class="max-w-[1280px] mx-auto px-gutter-sm md:px-gutter lg:px-gutter-lg flex flex-col gap-space-2xl">
+<div class="text-center max-w-2xl mx-auto flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Transparencia Total &amp; Seguridad Psicológica</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Reglas claras, entregas rápidas y cero sorpresas</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Construimos confianza técnica desde el primer minuto. Trabajamos con estándares industriales rígidos para garantizar tu retorno de inversión.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1: 6 Días -->
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col gap-space-md transition-all duration-300 hover:translate-y-[-4px] hover:bg-surface-container hover:shadow-xl">
+<div class="w-12 h-12 rounded-lg bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">timer</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">MÁXIMA VELOCIDAD</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Entrega en 6 Días</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              No tardamos meses. Diseñamos, programamos y optimizamos tu plataforma en 6 días hábiles con revisiones directas y entregables transparentes.
+            </p>
+</div>
+<div class="mt-auto pt-space-sm text-on-surface font-code-sm text-code-sm flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Cronograma estricto</span>
+</div>
+</div>
+<!-- Card 2: 50% Anticipo -->
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col gap-space-md transition-all duration-300 hover:translate-y-[-4px] hover:bg-surface-container hover:shadow-xl">
+<div class="w-12 h-12 rounded-lg bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">payments</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-sm text-code-sm text-primary font-semibold">COMPROMISO MUTUO</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Inversión 50% / 50%</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Se paga el <strong class="text-on-surface">50% inicial</strong> para apartar tu dominio, configurar la infraestructura cloud y bloquear tu cupo. El 50% restante solo al entregar tu web probada.
+            </p>
+</div>
+<div class="mt-auto pt-space-sm text-on-surface font-code-sm text-code-sm flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>Garantía de satisfacción</span>
+</div>
+</div>
+<!-- Card 3: Precios a Medida -->
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col gap-space-md transition-all duration-300 hover:translate-y-[-4px] hover:bg-surface-container hover:shadow-xl">
+<div class="w-12 h-12 rounded-lg bg-tertiary-container/30 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[28px]">tune</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-sm text-code-sm text-tertiary font-semibold">PRESUPUESTOS CLAROS</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Precios a Medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              El valor varía según los requerimientos: Landing de alta conversión, E-commerce robusto o App Web a medida. Pides cotización y recibes propuesta exacta en minutos.
+            </p>
+</div>
+<div class="mt-auto pt-space-sm text-on-surface font-code-sm text-code-sm flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]">price_check</span>
+<span>Sin costos ocultos</span>
+</div>
+</div>
+<!-- Card 4: Mantenimiento Blindado -->
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col gap-space-md transition-all duration-300 hover:translate-y-[-4px] hover:bg-surface-container hover:shadow-xl">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">shield</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">CERO DOLORES DE CABEZA</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Mantenimiento Blindado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Nos encargamos de respaldos periódicos, parches de seguridad, optimización de velocidad continua y soporte directo para que tu web nunca se caiga.
+            </p>
+</div>
+<div class="mt-auto pt-space-sm text-on-surface font-code-sm text-code-sm flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[16px]">support_agent</span>
+<span>Soporte 24/7 vía WhatsApp</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE SECTION: FAQ BOT SIMULATOR -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter-sm md:px-gutter lg:px-gutter-lg py-space-3xl" id="simulador">
+<div class="bg-surface-container-low/90 rounded-2xl p-space-md md:p-space-2xl shadow-2xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+<!-- Left Explanatory Column -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs bg-secondary-container/20 text-secondary px-space-md py-space-xs rounded-full w-fit font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">smart_toy</span>
+<span>SIMULADOR EN TIEMPO REAL</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold leading-tight">
+            Respuestas al instante, sin esperas ni tecnicismos confusos.
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Sabemos que tu tiempo vale oro. Diseñamos este simulador interactivo para resolver tus dudas más frecuentes sobre costos, tiempos y dinámica de trabajo.
+          </p>
+<div class="bg-surface-container p-space-md rounded-xl flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm text-on-surface font-label-lg text-label-lg">
+<span class="material-symbols-outlined text-tertiary">bolt</span>
+<span>¿Prefieres atención personalizada?</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Habla directamente con nuestro Director de Proyectos en WhatsApp sin intermediarios.
+            </p>
+<a class="mt-space-xs inline-flex items-center justify-center gap-space-xs bg-tertiary-container hover:bg-tertiary text-on-tertiary px-space-md py-space-sm rounded-lg font-label-lg text-label-lg transition-colors" href="https://wa.me/584127721317?text=Hola%20Nexo,%20quiero%20hacerles%20una%20consulta%20directa" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Escribir al 0412-7721317</span>
+</a>
+</div>
+</div>
+<!-- Right Interactive Chat Simulator Box -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl overflow-hidden shadow-xl flex flex-col">
+<!-- Chat Header -->
+<div class="bg-surface-container-high px-space-lg py-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="relative">
+<img alt="Asesor Técnico Nexo" class="w-12 h-12 rounded-full object-cover shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7gbX3D0beA6obtEOuFMGdL30JQD_enS6_I1SFgFq7cxLPImav6_rR08olseM96VXW2dI6FlhU1FAvpsiMn9zJt1IjGrTZncft7riymh34MPv77MvxNneeWTD-uecFc-EJcQ4-9zOXuPsQPT7OU9SwxzPUBiMOU1BNWHL4DCKBMroOb4N2ScLCfxjTTTbiyhMwst3Df95fvIdkhkhNPODR0ZWakbJUQWpUH0dd-Mw"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-tertiary rounded-full ring-2 ring-surface-container-high"></span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold text-[18px]">Nexo Support Bot</span>
+<span class="font-code-sm text-code-sm text-tertiary flex items-center gap-1">
+<span class="inline-block w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+                  En línea ahora | Respuestas inmediatas
+                </span>
+</div>
+</div>
+<div class="hidden sm:flex items-center gap-space-xs text-on-surface-variant font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+<span>Verificado Nexo Lab</span>
+</div>
+</div>
+<!-- Chat Message Thread Area -->
+<div class="p-space-lg flex flex-col gap-space-md min-h-[300px] max-h-[380px] overflow-y-auto bg-surface-container-lowest" id="chat-messages">
+<!-- Bot Initial Message -->
+<div class="flex items-start gap-space-sm max-w-[85%]">
+<img alt="Nexo" class="w-8 h-8 rounded-full object-cover shrink-0 mt-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7gbX3D0beA6obtEOuFMGdL30JQD_enS6_I1SFgFq7cxLPImav6_rR08olseM96VXW2dI6FlhU1FAvpsiMn9zJt1IjGrTZncft7riymh34MPv77MvxNneeWTD-uecFc-EJcQ4-9zOXuPsQPT7OU9SwxzPUBiMOU1BNWHL4DCKBMroOb4N2ScLCfxjTTTbiyhMwst3Df95fvIdkhkhNPODR0ZWakbJUQWpUH0dd-Mw"/>
+<div class="bg-surface-container-high p-space-md rounded-2xl rounded-tl-sm text-on-surface font-body-sm text-body-sm shadow-md">
+                ¡Hola! Bienvenido a <strong class="text-secondary">Nexo Digital Lab</strong>. Te ayudamos a tener tu plataforma web vendiendo en tiempo récord (6 días).
+                <br/><br/>
+                Selecciona una de las preguntas frecuentes aquí abajo para ver la respuesta detallada:
+              </div>
+</div>
+</div>
+<!-- Quick Interactive Option Pills -->
+<div class="p-space-md bg-surface-container-low flex flex-col gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Toca una opción para responder:</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs">
+<button class="text-left bg-surface-container hover:bg-surface-bright active:scale-[0.98] transition-all p-space-sm rounded-lg text-on-surface font-body-sm text-body-sm flex items-center gap-space-xs" onclick="triggerFaq(1)">
+<span class="material-symbols-outlined text-secondary text-[18px]">price_change</span>
+<span>¿Cuánto cuesta una página web?</span>
+</button>
+<button class="text-left bg-surface-container hover:bg-surface-bright active:scale-[0.98] transition-all p-space-sm rounded-lg text-on-surface font-body-sm text-body-sm flex items-center gap-space-xs" onclick="triggerFaq(2)">
+<span class="material-symbols-outlined text-tertiary text-[18px]">schedule</span>
+<span>¿Cuál es el tiempo de entrega?</span>
+</button>
+<button class="text-left bg-surface-container hover:bg-surface-bright active:scale-[0.98] transition-all p-space-sm rounded-lg text-on-surface font-body-sm text-body-sm flex items-center gap-space-xs" onclick="triggerFaq(3)">
+<span class="material-symbols-outlined text-primary text-[18px]">credit_card</span>
+<span>¿Cómo es la forma de pago?</span>
+</button>
+<button class="text-left bg-surface-container hover:bg-surface-bright active:scale-[0.98] transition-all p-space-sm rounded-lg text-on-surface font-body-sm text-body-sm flex items-center gap-space-xs" onclick="triggerFaq(4)">
+<span class="material-symbols-outlined text-secondary text-[18px]">security</span>
+<span>¿Qué incluye el mantenimiento?</span>
+</button>
+</div>
+<!-- Direct Human Hand-off Link inside bot container -->
+<div class="pt-space-xs flex justify-between items-center text-on-surface-variant font-code-sm text-code-sm">
+<span>¿Necesitas una cotización a medida?</span>
+<a class="text-tertiary hover:underline font-bold inline-flex items-center gap-1" href="https://wa.me/584127721317?text=Hola%20Nexo,%20vengo%20del%20simulador%20y%20quiero%20hablar%20con%20un%20asesor" rel="noopener noreferrer" target="_blank">
+<span>Hablar con un Humano (WhatsApp)</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SERVICES SECTION -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter-sm md:px-gutter lg:px-gutter-lg py-space-2xl">
+<div class="flex flex-col gap-space-2xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<span class="font-label-md text-label-md text-tertiary uppercase tracking-wider">Capacidades de Alto Impacto</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Nuestros Servicios Estratégicos</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Unificamos ingeniería de software de máxima velocidad con tácticas de marketing digital agresivas para maximizar tu flujo de caja.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+<!-- Service 1: Custom Web Programming -->
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col justify-between group transition-all duration-300 hover:bg-surface-container hover:shadow-2xl">
+<div class="flex flex-col gap-space-md">
+<div class="w-14 h-14 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]">code</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-sm text-code-sm text-primary uppercase">Programación Web Fullstack</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Desarrollo Web a Medida</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Código limpio y ultrarrápido sin plantillas genéricas pesadas. Diseñamos arquitectura frontend reactiva, bases de datos seguras y pasarelas de pago integradas.
+              </p>
+</div>
+<ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant pt-space-xs">
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> Carga en menos de 1.2 segundos</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> 100% Adaptado a móviles y tablets</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> Integración con WhatsApp y CRM</li>
+</ul>
+</div>
+<div class="pt-space-lg">
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-fixed inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform" href="https://wa.me/584127721317?text=Hola%20Nexo,%20me%20interesa%20el%20servicio%20de%20Desarrollo%20Web%20a%20medida" rel="noopener noreferrer" target="_blank">
+<span>Cotizar Desarrollo Web</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 2: Maintenance & Cloud -->
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col justify-between group transition-all duration-300 hover:bg-surface-container hover:shadow-2xl">
+<div class="flex flex-col gap-space-md">
+<div class="w-14 h-14 rounded-xl bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[32px]">published_with_changes</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-sm text-code-sm text-secondary uppercase">Monitoreo &amp; Estabilidad</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Mantenimiento y Optimización 24/7</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Tu plataforma protegida contra caídas, ataques y virus. Hacemos copias de respaldo continuas, auditorías de velocidad recurrentes y soporte prioritario.
+              </p>
+</div>
+<ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant pt-space-xs">
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> Respaldos automáticos en la nube</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> Parches de seguridad y SSL blindado</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> Actualizaciones técnicas mensuales</li>
+</ul>
+</div>
+<div class="pt-space-lg">
+<a class="font-label-lg text-label-lg text-secondary hover:text-secondary-fixed inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform" href="https://wa.me/584127721317?text=Hola%20Nexo,%20me%20interesa%20el%20plan%20de%20Mantenimiento%20Web" rel="noopener noreferrer" target="_blank">
+<span>Activar Plan de Mantenimiento</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 3: High Conversion Marketing -->
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col justify-between group transition-all duration-300 hover:bg-surface-container hover:shadow-2xl">
+<div class="flex flex-col gap-space-md">
+<div class="w-14 h-14 rounded-xl bg-tertiary-container/30 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[32px]">trending_up</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-sm text-code-sm text-tertiary uppercase">Estrategia de Ventas</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Marketing Digital &amp; Embudos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Tener tráfico no sirve si no compran. Creamos Landing Pages con copywriting persuasivo, analítica avanzada de eventos y embudos de WhatsApp de alta retención.
+              </p>
+</div>
+<ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant pt-space-xs">
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> Copywriting psicológico orientado a ventas</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> Medición exacta con Google Analytics 4</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[18px]">check</span> Botones de contacto con seguimiento directo</li>
+</ul>
+</div>
+<div class="pt-space-lg">
+<a class="font-label-lg text-label-lg text-tertiary hover:text-tertiary-fixed inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform" href="https://wa.me/584127721317?text=Hola%20Nexo,%20quiero%20un%20Embudo%20de%20Ventas%20y%20Marketing" rel="noopener noreferrer" target="_blank">
+<span>Escalar mis Conversiones</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4-STEP PSYCHOLOGICAL TIMELINE (6 DAYS) -->
+<section class="w-full bg-surface-container-lowest/90 py-space-3xl">
+<div class="max-w-[1280px] mx-auto px-gutter-sm md:px-gutter lg:px-gutter-lg flex flex-col gap-space-2xl">
+<div class="text-center max-w-xl mx-auto flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Metodología Ágil Garantizada</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Cómo construimos tu web en solo 6 días</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Un proceso quirúrgico y transparente donde tú tienes control total de cada hito.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Step 1 -->
+<div class="bg-surface-container p-space-lg rounded-xl flex flex-col gap-space-sm relative">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">01</span>
+<span class="font-label-md text-label-md bg-surface-container-highest px-space-sm py-0.5 rounded text-on-surface font-semibold">Día 1</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Anticipo 50% &amp; Setup</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Se abona el 50% inicial para apartar tu cupo en el calendario. Configuramos el dominio oficial, activamos el hosting cloud de ultra velocidad y estructuramos la arquitectura de contenidos.
+          </p>
+<div class="mt-auto pt-space-xs font-code-sm text-code-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">domain_verification</span>
+<span>Infraestructura asegurada</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container p-space-lg rounded-xl flex flex-col gap-space-sm relative">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg font-bold text-secondary">02</span>
+<span class="font-label-md text-label-md bg-surface-container-highest px-space-sm py-0.5 rounded text-on-surface font-semibold">Días 2 y 3</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Diseño &amp; Programación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Escribimos el código a medida con estética moderna de alta conversión. Diagramamos cada sección aplicando gatillos mentales, jerarquía visual y adaptación móvil perfecta.
+          </p>
+<div class="mt-auto pt-space-xs font-code-sm text-code-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">devices</span>
+<span>Diseño responsivo listo</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container p-space-lg rounded-xl flex flex-col gap-space-sm relative">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg font-bold text-tertiary">03</span>
+<span class="font-label-md text-label-md bg-surface-container-highest px-space-sm py-0.5 rounded text-on-surface font-semibold">Días 4 y 5</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Integraciones &amp; Test 99</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Conectamos los botones a tu WhatsApp directo, formularios automáticos, píxeles de medición y ejecutamos la auditoría de Google PageSpeed para alcanzar la máxima calificación.
+          </p>
+<div class="mt-auto pt-space-xs font-code-sm text-code-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">speed</span>
+<span>PageSpeed 95+ validado</span>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container p-space-lg rounded-xl flex flex-col gap-space-sm relative">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg font-bold text-primary-fixed">04</span>
+<span class="font-label-md text-label-md bg-tertiary-container text-on-tertiary px-space-sm py-0.5 rounded font-semibold">Día 6 (Lanzamiento)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Entrega &amp; Saldo 50%</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Revisas tu sitio en vivo al 100%. Solo cuando estés plenamente satisfecho, se abona el 50% final restante y transferimos todas las credenciales de propiedad y control.
+          </p>
+<div class="mt-auto pt-space-xs font-code-sm text-code-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">rocket_launch</span>
+<span>¡Tu web lista para vender!</span>
+</div>
+</div>
+</div>
+<!-- Scarcity / Slots remaining notification bar -->
+<div class="bg-surface-container-high p-space-md rounded-xl flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<span class="flex h-3 w-3 rounded-full bg-secondary animate-ping"></span>
+<p class="font-body-md text-body-md text-on-surface">
+<strong>Disponibilidad de esta semana:</strong> Solo aceptamos 3 proyectos simultáneos para garantizar la entrega de 6 días sin demoras.
+          </p>
+</div>
+<a class="whitespace-nowrap px-space-lg py-space-xs rounded bg-secondary hover:bg-secondary-container text-on-secondary hover:text-on-secondary-container font-label-md text-label-md transition-colors font-bold" href="https://wa.me/584127721317?text=Hola%20Nexo,%20quiero%20consultar%20si%20tienen%20cupo%20disponible%20esta%20semana" rel="noopener noreferrer" target="_blank">
+          Consultar Cupos (0412-7721317)
+        </a>
+</div>
+</div>
+</section>
+<!-- CLOSING HIGH-CONVERSION BANNER -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter-sm md:px-gutter lg:px-gutter-lg py-space-3xl">
+<div class="relative rounded-2xl overflow-hidden bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-low p-space-xl md:p-space-3xl shadow-2xl flex flex-col items-center text-center gap-space-lg">
+<span class="font-label-md text-label-md text-tertiary uppercase tracking-widest font-bold">¿Listo para dejar de perder ventas?</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface max-w-3xl font-bold">
+        Tu nueva página web funcionando a toda velocidad en solo 6 días hábiles.
+      </h2>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-2xl">
+        Sin contratos complicados. Paga el 50% para arrancar hoy mismo y el 50% al comprobar los resultados en vivo.
+      </p>
+<div class="flex flex-col sm:flex-row items-center gap-space-md pt-space-sm">
+<a class="px-space-xl py-space-md rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg transition-all duration-300 shadow-[0_0_24px_rgba(124,58,237,0.45)] hover:shadow-[0_0_36px_rgba(124,58,237,0.7)] flex items-center gap-space-sm" href="https://wa.me/584127721317?text=Hola%20Nexo,%20quiero%20arrancar%20mi%20proyecto%20web%20hoy" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Hablar por WhatsApp (0412-7721317)</span>
+</a>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Atención inmediata en menos de 15 minutos</span>
+</div>
+</div>
+</section>
+<!-- STICKY FLOATING WHATSAPP BUTTON WITH TOOLTIP -->
+<aside class="fixed bottom-6 right-6 z-50 flex items-center gap-space-xs group">
+<!-- Tooltip -->
+<div class="hidden sm:flex items-center gap-1 bg-surface-container-highest/95 backdrop-blur-md text-on-surface px-space-md py-space-xs rounded-full shadow-2xl transition-all duration-300 group-hover:scale-105">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-md text-label-md">¡Escríbenos al <strong class="text-tertiary">0412-7721317</strong>!</span>
+</div>
+<!-- WhatsApp Floating Icon -->
+<a aria-label="Contactar a Nexo por WhatsApp" class="w-14 h-14 rounded-full bg-tertiary-container hover:bg-tertiary text-on-tertiary flex items-center justify-center shadow-[0_0_24px_rgba(78,222,163,0.5)] transition-transform duration-300 hover:scale-110 active:scale-95" href="https://wa.me/584127721317?text=Hola%20Nexo,%20tengo%20una%20consulta%20rápida" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[32px]">chat</span>
+</a>
+</aside>
+</div>
+<!-- INTERACTIVE FAQ BOT JAVASCRIPT -->
+<script>
+  function triggerFaq(option) {
+    const container = document.getElementById('chat-messages');
+    if (!container) return;
+
+    let userQuestion = "";
+    let botResponse = "";
+
+    switch(option) {
+      case 1:
+        userQuestion = "¿Cuánto cuesta una página web?";
+        botResponse = "Los precios varían de acuerdo a los requerimientos y complejidad de tu negocio (Landing Page de conversión rápida, Tienda online completa o Plataforma web a medida). Puedes contactarnos directo al WhatsApp para una cotización exacta y sin compromiso en menos de 15 minutos.";
+        break;
+      case 2:
+        userQuestion = "¿Cuál es el tiempo de entrega?";
+        botResponse = "¡Récord absoluto! Nuestro plazo de entrega estándar es de 6 días hábiles con revisiones incluidas, pruebas de conversión y optimización de velocidad de carga extrema (Google Score 99/100).";
+        break;
+      case 3:
+        userQuestion = "¿Cómo es la forma de pago?";
+        botResponse = "Se abona el 50% antes de comenzar el proyecto para apartar el dominio premium, configurar los servidores ultrarrápidos e iniciar el desarrollo en nuestro calendario. El 50% restante se cancela contra entrega cuando estés 100% satisfecho con tu web.";
+        break;
+      case 4:
+        userQuestion = "¿Qué incluye el mantenimiento web?";
+        botResponse = "Incluye soporte prioritario 24/7 por WhatsApp, copias de respaldo automáticas, parches de seguridad contra ataques, optimización SEO técnica y actualizaciones mensuales para que no tengas dolores de cabeza.";
+        break;
+    }
+
+    // Append User Question
+    const userBubble = document.createElement('div');
+    userBubble.className = "flex items-start justify-end gap-space-sm max-w-[85%] ml-auto";
+    userBubble.innerHTML = `
+      <div class="bg-primary-container p-space-md rounded-2xl rounded-tr-sm text-on-primary-container font-body-sm text-body-sm shadow-md">
+        ${userQuestion}
+      </div>
+      <span class="material-symbols-outlined text-primary text-[24px] mt-1">account_circle</span>
+    `;
+    container.appendChild(userBubble);
+    container.scrollTop = container.scrollHeight;
+
+    // Simulate Bot Typing & Response
+    setTimeout(() => {
+      const botBubble = document.createElement('div');
+      botBubble.className = "flex items-start gap-space-sm max-w-[85%]";
+      botBubble.innerHTML = `
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7gbX3D0beA6obtEOuFMGdL30JQD_enS6_I1SFgFq7cxLPImav6_rR08olseM96VXW2dI6FlhU1FAvpsiMn9zJt1IjGrTZncft7riymh34MPv77MvxNneeWTD-uecFc-EJcQ4-9zOXuPsQPT7OU9SwxzPUBiMOU1BNWHL4DCKBMroOb4N2ScLCfxjTTTbiyhMwst3Df95fvIdkhkhNPODR0ZWakbJUQWpUH0dd-Mw" alt="Nexo" class="w-8 h-8 rounded-full object-cover shrink-0 mt-1">
+        <div class="bg-surface-container-high p-space-md rounded-2xl rounded-tl-sm text-on-surface font-body-sm text-body-sm shadow-md flex flex-col gap-space-sm">
+          <span>${botResponse}</span>
+          <a href="https://wa.me/584127721317?text=Hola%20Nexo,%20quiero%20conversar%20sobre:%20${encodeURIComponent(userQuestion)}" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="inline-flex items-center gap-1 text-tertiary font-bold font-label-md text-label-md hover:underline pt-1">
+            <span class="material-symbols-outlined text-[16px]">chat</span>
+            <span>Hablar de esto en WhatsApp (0412-7721317)</span>
+          </a>
+        </div>
+      `;
+      container.appendChild(botBubble);
+      container.scrollTop = container.scrollHeight;
+    }, 400);
+  }
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant mt-space-3xl"><div class="max-w-[1280px] mx-auto px-gutter-sm md:px-gutter lg:px-gutter-lg pt-space-3xl pb-space-2xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg pb-space-2xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Nexo<span class="text-secondary">.</span></span></div><p class="text-on-surface-variant font-body-sm text-body-sm leading-relaxed max-w-sm">Ingeniería de software de alta conversión, infraestructura cloud ultrarrápida y mantenimiento crítico 24/7 para empresas en expansión global.</p><div class="inline-flex items-center gap-space-xs bg-surface-container-low px-space-md py-space-xs rounded-full w-fit"><span class="h-2 w-2 rounded-full bg-tertiary animate-pulse"></span><span class="font-code-sm text-code-sm text-tertiary font-medium">SLA 99.9% Uptime Monitoreado</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Navegación</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Servicios de Desarrollo</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Arquitectura Cloud</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Proceso de Trabajo</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Casos de Éxito &amp; Métricas</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Preguntas Frecuentes</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Contacto Directo</span><p class="font-body-sm text-body-sm text-on-surface-variant">Soporte técnico y nuevos proyectos:</p><a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-secondary-fixed transition-colors" href="https://wa.me/584127721317" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">call</span><span>0412-7721317 (WhatsApp)</span></a><span class="font-code-sm text-code-sm text-on-surface-variant">Lun - Vie: 8:00 AM - 8:00 PM EST</span><span class="font-code-sm text-code-sm text-tertiary">Respuesta promedio: &lt; 15 mins</span></div><div class="flex flex-col gap-space-md"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Confianza &amp; Seguridad</span><div class="flex flex-wrap gap-space-xs"><span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container font-label-md text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-secondary text-[16px]">lock</span><span>SSL 256-bit</span></span><span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container font-label-md text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-tertiary text-[16px]">speed</span><span>100/100 Core Web Vitals</span></span><span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container font-label-md text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-primary text-[16px]">verified_user</span><span>ISO 27001 Ready</span></span></div></div></div><div class="pt-space-xl flex flex-col md:flex-row items-center justify-between gap-space-md"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 Nexo Digital Lab. Todos los derechos reservados.</p><div class="flex items-center gap-space-lg font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Términos del Servicio</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Privacidad</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Seguridad</a></div></div></div></footer></body></html>
